@@ -47,7 +47,8 @@ User=martins
 Group=martins
 WorkingDirectory=/var/www/lexr-cash
 Environment="PATH=/var/www/lexr-cash/.venv/bin"
-ExecStart=/var/www/lexr-cash/.venv/bin/fastapi run --port 5353
+ExecStart=/var/www/lexr-cash/.venv/bin/fastapi run \
+    --port 5353
 Restart=always
 RestartSec=5
 
