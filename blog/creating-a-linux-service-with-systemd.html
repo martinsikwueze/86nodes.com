@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>86nodes | Creating a Linux Service with Systemd</title>
+        <meta name="description" content="Creating a Linux Service with Systemd" />
+
+        <!-- Favicons -->
+        <!--<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">-->
+
+        <!-- Open Graph: four required tags, a few nice ones. That's the whole "integration". -->
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="86nodes | Creating a Linux Service with Systemd" />
+        <meta property="og:description" content="Creating a Linux Service with Systemd" />
+        <meta property="og:url" content="https://86nodes.com/" />
+        <!--<meta property="og:image" content="https://86nodes.com/www.webp">
+    <meta property="og:image:width" content="3003">
+    <meta property="og:image:height" content="2210">
+    <meta property="og:image:alt" content="Robert Cailliau’s W3 logo">-->
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": "86nodes",
+                "description": "Creating a Linux Service with Systemd",
+                "inLanguage": "en",
+                "datePublished": "2026-12-26",
+                "dateModified": "2026-12-26",
+                "author": { "@type": "Person", "name": "Ikwueze Martins" }
+            }
+        </script>
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body>
+        <nav>
+            <a href="../index.html">Go Home</a>
+        </nav>
+        <header>
+            <h1>Creating a Linux Service with Systemd</h1>
+        </header>
+        <main>
+            <article>
+                <section>
+                    <h2>Service file Template</h2>
+                    <pre><code>[Unit]
+Description=
+After=network.target
+
+[Service]
+User=
+Group=
+WorkingDirectory=
+Environment=
+ExecStart=
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+</code></pre>
+                </section>
+                <section>
+                    <h2>Finished Version</h2>
+                    <pre><code>[Unit]
+Description=FastAPI Finance Management System
+After=network.target
+
+[Service]
+User=martins
+Group=martins
+WorkingDirectory=/var/www/lexr-cash
+Environment="PATH=/var/www/lexr-cash/.venv/bin"
+ExecStart=/var/www/lexr-cash/.venv/bin/fastapi run --port 5353
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+</code></pre>
+                </section>
+            </article>
+        </main>
+    </body>
+</html>

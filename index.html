@@ -1,37 +1,67 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>86nodes</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <main>
-      <div class="wrapper">
-        <section>
-          <h1>86nodes</h1>
-          <p>Welcome! :)</p>
-        </section>
-        <section>
-            <h2>Projects</h2>
-            <ul>
-                <li>
-                    <a href="https://cash.86nodes.com">Lexr Cash</a>
-                </li>
-            </ul>
-        </section>
-        <section>
-          <h2>Articles</h2>
-          <ul>
-            <li>
-              <a href="youtube/creating_a_linux_service_with_systemd.html">
-                Creating a Linux Service with Systemd</a
-              >
-            </li>
-          </ul>
-        </section>
-      </div>
-    </main>
-  </body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>86nodes</title>
+        <meta name="description" content="86nodes' Personal Website" />
+
+        <!-- Favicons -->
+        <!--<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">-->
+
+        <!-- Open Graph: four required tags, a few nice ones. That's the whole "integration". -->
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content="86nodes" />
+        <meta property="og:description" content="86nodes' Personal Website" />
+        <meta property="og:url" content="https://86nodes.com/" />
+        <!--<meta property="og:image" content="https://86nodes.com/www.webp">
+    <meta property="og:image:width" content="3003">
+    <meta property="og:image:height" content="2210">
+    <meta property="og:image:alt" content="Robert Cailliau’s W3 logo">-->
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": "86nodes",
+                "description": "86nodes' Personal Website",
+                "inLanguage": "en",
+                "datePublished": "2026-12-25",
+                "dateModified": "2026-12-25",
+                "author": { "@type": "Person", "name": "Ikwueze Martins" }
+            }
+        </script>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>86nodes</h1>
+            <p><em>Welcome! :)</em></p>
+        </header>
+        <main>
+            <article>
+                <section>
+                    <h2>Projects</h2>
+                    <details>
+                        <summary>Lexr Cash</summary>
+                        <p>A simple personal finance tracker</p>
+                        <a href="https://cash.86nodes.com/">Visit Here</a>
+                    </details>
+                </section>
+                <section>
+                    <h2>Blog</h2>
+                    <ul>
+                        <li>
+                            <a href="blog/creating-a-linux-service-with-systemd.html">
+                                Creating a Linux Service with Systemd
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+        </main>
+    </body>
 </html>

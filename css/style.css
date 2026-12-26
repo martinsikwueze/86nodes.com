@@ -1,0 +1,93 @@
+:root {
+    --bg: #fff;
+    --fg: #111;
+    --dim: #555;
+    --code: #f0f0f0;
+    --link: #00e;
+}
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --bg: #151515;
+        --fg: #e4e4e4;
+        --dim: #9a9a9a;
+        --code: #262626;
+        --link: #8ab4ff;
+    }
+}
+:root[data-theme="dark"] {
+    --bg: #151515;
+    --fg: #e4e4e4;
+    --dim: #9a9a9a;
+    --code: #262626;
+    --link: #8ab4ff;
+}
+body {
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    font-family: Georgia, "Times New Roman", serif;
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+}
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+h2 {
+    margin-top: 3rem;
+}
+a {
+    color: var(--link);
+}
+pre {
+    background: var(--code);
+    padding: 1rem;
+    overflow-x: auto;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+code {
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+}
+:not(pre) > code {
+    background: var(--code);
+    padding: 0.1em 0.3em;
+}
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+details {
+    margin: 1rem 0;
+    margin-inline-start: 1.5rem;
+}
+nav {
+    font-size: 0.95rem;
+}
+/*footer {
+    margin-top: 4rem;
+    color: var(--dim);
+    font-size: 0.95rem;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+details > .gallery {
+    margin-inline-start: -1.5rem;
+}
+.gallery figure {
+    flex: 1 1 18rem;
+    margin: 0;
+}
+.gallery img {
+    max-width: 100%;
+    height: auto;
+}*/
